@@ -1,0 +1,6 @@
+# Generated SQLite database
+bmi_history.db
+
+# Python bytecode
+__pycache__/
+*.pyc
