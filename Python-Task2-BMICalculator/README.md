@@ -85,10 +85,14 @@ Python-Task2-BMICalculator/
 
 ## Screenshots
 
-> Replace these placeholders with real screenshots after running the app.
+**Main window** — user selector, inputs, and the loaded BMI trend:
 
 ![Main window](screenshots/main_window.png)
 
+**Colour-coded result** — a healthy BMI shown in green after calculating:
+
 ![Colour-coded result](screenshots/result.png)
+
+**BMI trend graph** — points coloured by category with the healthy band shaded:
 
 ![BMI trend graph](screenshots/trend_graph.png)
