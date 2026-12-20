@@ -1,0 +1,6 @@
+# This project uses the Python standard library only:
+#   socket, threading, sqlite3, tkinter, hashlib, json.
+# No third-party packages are required.
+#
+# tkinter ships with most Python installs; on some Linux distros install it with:
+#   sudo apt install python3-tk

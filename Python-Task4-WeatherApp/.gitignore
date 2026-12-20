@@ -1,0 +1,8 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Environment / secrets (never commit the real key)
+.env
+*.env
+!.env.example

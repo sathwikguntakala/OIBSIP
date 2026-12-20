@@ -1,0 +1,6 @@
+SpeechRecognition>=3.8
+pyttsx3>=2.90
+requests>=2.25
+python-dotenv>=0.19
+# Microphone capture also needs PyAudio:
+#   pip install pyaudio   (Linux: sudo apt install portaudio19-dev python3-pyaudio first)
